@@ -1,0 +1,5 @@
+aiohttp
+tqdm
+fhaviary[litqa]
+datasets
+json5
